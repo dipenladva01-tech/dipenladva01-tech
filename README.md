@@ -1,6 +1,6 @@
 # Hi, I'm Dipen
 
-I build Android apps and libraries in Kotlin.
+I'm a software developer focused on iOS. I also build Android apps and Kotlin libraries, and I'm happy to work across the stack.
 
 ## Projects
 
