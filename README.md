@@ -2,6 +2,15 @@
 
 I'm a software developer focused on iOS. I also build Android apps and Kotlin libraries, and I'm happy to work across the stack.
 
+## iOS experience
+
+I have 2+ years of professional iOS experience, working in Swift, SwiftUI, UIKit and Objective-C. That work is in private company repositories, so it isn't on this profile. It includes:
+
+- Building app screens and features
+- Connecting apps to APIs and handling their data
+- Payments and sign-in
+- App Store releases, crash fixes and performance
+
 ## Projects
 
 ### [Grabber](https://github.com/dipenladva01-tech/Grabber)
